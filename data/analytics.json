@@ -1,0 +1,710 @@
+[
+  {
+    "id": "15463608-6c62-4dfd-8576-858198c25ba6",
+    "event": "section_view",
+    "label": "quality",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-19T09:26:02.286Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0"
+    }
+  },
+  {
+    "id": "7fdb6536-17a5-4d3f-823f-74813b588aea",
+    "event": "section_view",
+    "label": "services",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-19T09:26:01.842Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0"
+    }
+  },
+  {
+    "id": "3c046d7a-710c-4d6e-9149-b0d9030d07b5",
+    "event": "section_view",
+    "label": "trust",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-19T09:26:01.771Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0"
+    }
+  },
+  {
+    "id": "e1a632dc-ec55-4c2b-a8f7-2a8e13fed49f",
+    "event": "section_view",
+    "label": "hero",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-19T09:26:01.684Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0"
+    }
+  },
+  {
+    "id": "3d7e1487-b9c1-4781-be39-ac7cd327be55",
+    "event": "page_view",
+    "label": "home",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-19T09:26:01.252Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0"
+    }
+  },
+  {
+    "id": "049e5e4f-ea1f-4b64-abdc-ffacedd67b3b",
+    "event": "section_view",
+    "label": "hero",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:10:24.705Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "d2000a76-e98e-40fa-b95b-c0ff8bfc63d0",
+    "event": "section_view",
+    "label": "trust",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:10:24.595Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "9148561f-6bed-4d5f-b59a-61e0fc672e55",
+    "event": "section_view",
+    "label": "services",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:10:23.840Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "e152b1b2-0ffe-4dc3-8638-e4aaa73d0b02",
+    "event": "section_view",
+    "label": "social",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:10:18.645Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "4b45023b-8cce-4f13-8b11-8083d7db591d",
+    "event": "section_view",
+    "label": "inquiry",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:10:16.122Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "e9135aa6-b745-4f46-8c7e-4a9886cc73e1",
+    "event": "section_view",
+    "label": "quality",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:06:12.872Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "087f9e98-491f-4400-bb5b-15d8e9392ee9",
+    "event": "section_view",
+    "label": "global",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:06:12.809Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "57df1a71-a501-4379-978b-fb279297ef01",
+    "event": "section_view",
+    "label": "process",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:06:12.680Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "1b030446-341a-4df1-8473-093efdd79a79",
+    "event": "section_view",
+    "label": "logos",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:06:12.502Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "3ac007d8-b0c2-4e2d-9562-018fa94d18e8",
+    "event": "page_view",
+    "label": "home",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:06:12.476Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "2e1eb1a0-c619-46c6-b4d5-45d9e8164952",
+    "event": "section_view",
+    "label": "logos",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:05:57.712Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "a3f21e07-e0ad-4dda-b607-5f6104eb6890",
+    "event": "page_view",
+    "label": "home",
+    "path": "/#inquiry",
+    "language": "ar",
+    "createdAt": "2026-05-19T09:05:57.687Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "d116755f-9dc5-44d7-aecb-331ef423de0b",
+    "event": "click",
+    "label": "nav_inquiry",
+    "path": "/#home",
+    "language": "ar",
+    "createdAt": "2026-05-19T08:58:46.978Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "5f288220-9475-42c0-b865-6b6a1cd82ad3",
+    "event": "language_change",
+    "label": "ar",
+    "path": "/#home",
+    "language": "ar",
+    "createdAt": "2026-05-19T08:58:42.449Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "334259b5-bce9-4981-96ae-df4f391f0988",
+    "event": "language_change",
+    "label": "hi",
+    "path": "/#home",
+    "language": "hi",
+    "createdAt": "2026-05-19T08:58:37.752Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "8f6d92e8-23c0-406c-b2f0-7ccd6c019457",
+    "event": "click",
+    "label": "download_catalog",
+    "path": "/#products",
+    "language": "en",
+    "createdAt": "2026-05-19T08:57:58.953Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "446db3e1-8c45-4e21-a881-42cdeae75976",
+    "event": "click",
+    "label": "download_catalog",
+    "path": "/#products",
+    "language": "en",
+    "createdAt": "2026-05-19T08:57:58.742Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "d56c26d6-58ee-47b7-b337-401927d0dad7",
+    "event": "click",
+    "label": "download_catalog",
+    "path": "/#products",
+    "language": "en",
+    "createdAt": "2026-05-19T08:57:54.891Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "c2b1a3b3-bbdc-411f-8462-8fda44e0ef28",
+    "event": "click",
+    "label": "download_catalog",
+    "path": "/#products",
+    "language": "en",
+    "createdAt": "2026-05-19T08:57:52.638Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "ca66a33d-8be4-4501-a479-8758587fa01d",
+    "event": "click",
+    "label": "hero_products",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-19T08:57:47.740Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "be2fe3ec-9a4b-4cb4-b375-08f214397c13",
+    "event": "chat_message",
+    "label": "product",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-17T11:33:42.223Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "c60a45bb-cef7-4415-8f3f-230f74811b62",
+    "event": "chat_open",
+    "label": "assistant",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-17T11:33:11.451Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "9714d67b-d741-4b0e-bf02-c6b06029f3c4",
+    "event": "quote_prefill",
+    "label": "Peppermint Oil",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-17T11:32:59.371Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "5de6db2e-c507-43ae-bb61-2e29b0ab5789",
+    "event": "product_open",
+    "label": "Peppermint Oil",
+    "path": "/#products",
+    "language": "en",
+    "createdAt": "2026-05-17T11:32:46.572Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "9909382f-2055-4149-a824-bcf0cb64f5cb",
+    "event": "section_view",
+    "label": "products",
+    "path": "/#products",
+    "language": "en",
+    "createdAt": "2026-05-17T11:32:35.819Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "9a8a0d5d-77da-4550-82b5-493bb1a83c8f",
+    "event": "click",
+    "label": "download_catalog",
+    "path": "/#products",
+    "language": "en",
+    "createdAt": "2026-05-17T11:32:18.815Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "3e7711cc-606a-4f99-9545-b67c92dc6a19",
+    "event": "click",
+    "label": "nav_products",
+    "path": "/#services",
+    "language": "en",
+    "createdAt": "2026-05-17T11:32:10.384Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "b1416e30-006b-4d21-9d15-b6e65d224402",
+    "event": "click",
+    "label": "nav_services",
+    "path": "/#quality",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:57.032Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "cdc2848e-6a05-482f-a847-fed53e0fc355",
+    "event": "click",
+    "label": "nav_quality",
+    "path": "/#global",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:37.038Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "2a5850d0-aeaf-4829-9ac9-4d39cb8be221",
+    "event": "click",
+    "label": "nav_global",
+    "path": "/#admin",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:32.219Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "5c35b623-f9de-4d2c-b18c-7f27bccf26ad",
+    "event": "section_view",
+    "label": "admin",
+    "path": "/#admin",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:28.038Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "a5db9d7c-1d08-433b-92ac-4065c8f324fa",
+    "event": "section_view",
+    "label": "social",
+    "path": "/#admin",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:27.822Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "2408b2a8-aedd-411e-9bad-97a7d28af06f",
+    "event": "click",
+    "label": "nav_admin",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:27.608Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "a02f801e-f28a-4513-87d3-8d07259488ba",
+    "event": "section_view",
+    "label": "inquiry",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:16.071Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "38738794-d4cb-4caf-bedd-cb75a7ca90f5",
+    "event": "section_view",
+    "label": "logos",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:15.724Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "93e776ae-e92f-4aae-9433-8dfb4ecae095",
+    "event": "section_view",
+    "label": "process",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:15.599Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "1ca50070-2487-42ee-b14b-c9792d5e0e16",
+    "event": "section_view",
+    "label": "global",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:15.511Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "4e8474e5-3b21-4e1c-8425-e7f8ccac21f4",
+    "event": "section_view",
+    "label": "quality",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:15.433Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "63fcc138-4f30-4a92-9903-cf35be5c7f61",
+    "event": "section_view",
+    "label": "services",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:15.212Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "eb496b11-0cc0-441f-ae1e-2c14b4e6104c",
+    "event": "section_view",
+    "label": "trust",
+    "path": "/#inquiry",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:15.172Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "44bdb196-e064-4749-bb3c-9e68ae1c5a6e",
+    "event": "click",
+    "label": "nav_inquiry",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:14.934Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "6c298086-6877-4616-b4e5-51758c883588",
+    "event": "section_view",
+    "label": "hero",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:09.148Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "6b517a1b-941c-4b7d-a94a-4e570c76afda",
+    "event": "page_view",
+    "label": "home",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:31:09.120Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "bfe675ab-3efd-4575-865e-3e9dea2eec50",
+    "event": "section_view",
+    "label": "admin",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:28:58.927Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "e37f9171-42b1-4a50-97f8-f3bbc5ca4883",
+    "event": "section_view",
+    "label": "social",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:28:52.280Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "a2398e77-e02a-4aeb-a01a-b83c2bd90ba9",
+    "event": "section_view",
+    "label": "inquiry",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:28:50.298Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "20c64121-e03f-44c9-946b-b5765a3f9d60",
+    "event": "section_view",
+    "label": "logos",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:28:35.505Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "a6045c5a-6ee7-4092-a15c-58fa61f76531",
+    "event": "section_view",
+    "label": "process",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:28:28.496Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "899e0022-0bb5-40f4-ad8f-9d3329010bbf",
+    "event": "section_view",
+    "label": "global",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:28:23.796Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "e163df4a-4607-4f61-91bd-a83b1c73a3ac",
+    "event": "section_view",
+    "label": "quality",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:27:58.158Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "4355ff13-9e4a-4f63-9f6d-c6b197e79a04",
+    "event": "section_view",
+    "label": "services",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:27:36.281Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "6e93e885-0fd7-4e71-9a3c-6e70e3555c6f",
+    "event": "section_view",
+    "label": "trust",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:27:34.819Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "b56bccd3-9828-4651-a728-a5cfb32b2d6c",
+    "event": "section_view",
+    "label": "hero",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:27:20.666Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  },
+  {
+    "id": "ef19e292-8029-420e-89a3-2ffd914cb1ad",
+    "event": "page_view",
+    "label": "home",
+    "path": "/",
+    "language": "en",
+    "createdAt": "2026-05-17T11:27:20.613Z",
+    "meta": {
+      "ipHash": "eff8e7ca506627fe",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.513.40821 Chrome/148.0.7778.97 Electron/42.0.1 Safari/537.36"
+    }
+  }
+]

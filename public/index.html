@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ramsha Lifesciences Pvt. Ltd. premium pharmaceutical export, private labelling, third party manufacturing, R&D formulation and OEM solutions platform.">
+    <title>Ramsha Lifesciences Pvt. Ltd.</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="top-line" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Ramsha Lifesciences home">
+        <span class="brand-mark">RL</span>
+        <span>
+          <strong>Ramsha Lifesciences</strong>
+          <small>Export ecosystem</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
+        <a href="#products" data-track="nav_products">Products</a>
+        <a href="#services" data-track="nav_services">Services</a>
+        <a href="#quality" data-track="nav_quality">Quality</a>
+        <a href="#global" data-track="nav_global">Global</a>
+        <a href="#admin" data-track="nav_admin">Admin</a>
+        <select id="languageSwitch" class="language-switch" aria-label="Language">
+          <option value="en">EN</option>
+          <option value="hi">HI</option>
+          <option value="ar">AR</option>
+          <option value="fr">FR</option>
+        </select>
+        <a class="nav-cta" href="#inquiry" data-track="nav_inquiry">Inquiry</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero section-observe" data-section="hero">
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Premium pharma exports from India</p>
+          <h1>Ramsha Lifesciences Pvt. Ltd.</h1>
+          <p class="hero-lede">
+            A young, premium and trust-first pharmaceutical export platform for APIs,
+            nutraceuticals, private labelling, third party manufacturing, R&D formulation
+            and OEM solutions.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#inquiry" data-track="hero_inquiry">Start buyer inquiry</a>
+            <a class="button secondary" href="#products" data-track="hero_products">Explore catalog</a>
+          </div>
+        </div>
+        <form id="heroLeadForm" class="hero-lead-card" aria-label="Fast buyer inquiry">
+          <span class="panel-kicker">Fast buyer intake</span>
+          <h2>Get a reply-ready inquiry started.</h2>
+          <p id="heroSignal">Inquiry-ready export stack</p>
+          <div class="mini-form-grid">
+            <label>Name<input name="name" autocomplete="name" required></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required></label>
+            <label>Phone<input name="phone" autocomplete="tel" required></label>
+            <label>Company<input name="company" autocomplete="organization" required></label>
+            <label>Country<input name="country" autocomplete="country-name" placeholder="Target market"></label>
+            <label>Need<select name="category" id="heroCategory"></select></label>
+            <label class="full">Message<textarea name="message" rows="3" placeholder="Product, quantity, documents, timeline" required></textarea></label>
+          </div>
+          <label class="check full"><input type="checkbox" name="consent" required> I agree to be contacted about this inquiry.</label>
+          <button class="button primary" type="submit">Capture inquiry</button>
+          <p id="heroLeadStatus" class="form-status" role="status"></p>
+        </form>
+        <div class="hero-stats" aria-label="Platform highlights">
+          <span><strong>20+</strong> target markets</span>
+          <span><strong>5</strong> service engines</span>
+          <span><strong>24h</strong> inquiry routing</span>
+        </div>
+      </section>
+
+      <section class="trust-band section-observe" data-section="trust">
+        <div>
+          <span>Private Labelling</span>
+          <span>Third Party Manufacturing</span>
+          <span>R&D Formulation</span>
+          <span>OEM Solutions</span>
+          <span>Export Sourcing</span>
+        </div>
+      </section>
+
+      <section id="services" class="section section-observe" data-section="services">
+        <div class="section-head">
+          <p class="eyebrow">Business model</p>
+          <h2>Flexible today, manufacturing-ready tomorrow.</h2>
+          <p>
+            The language is intentionally precise: Ramsha is positioned as an exporter,
+            sourcing partner and private-label/OEM coordinator now, while leaving room
+            for future manufacturing expansion.
+          </p>
+        </div>
+        <div id="serviceGrid" class="service-grid"></div>
+      </section>
+
+      <section id="products" class="section tinted section-observe" data-section="products">
+        <div class="section-head wide">
+          <p class="eyebrow">Product intelligence</p>
+          <h2>Searchable product ecosystem for global B2B buyers.</h2>
+          <p>
+            API, nutraceutical, ayurvedic, excipient, essential oil, personal care and
+            OEM categories are searchable and quote-ready through real API routes.
+          </p>
+        </div>
+        <div class="product-toolbar" role="search">
+          <label>
+            <span>Search</span>
+            <input id="productSearch" type="search" placeholder="API, vitamin, oil, private label...">
+          </label>
+          <label>
+            <span>Category</span>
+            <select id="categoryFilter"></select>
+          </label>
+          <label>
+            <span>Division</span>
+            <select id="divisionFilter"></select>
+          </label>
+          <a class="icon-button" href="/api/catalog.csv" data-track="download_catalog" title="Download catalog CSV" aria-label="Download catalog CSV">CSV</a>
+        </div>
+        <div id="productGrid" class="product-grid"></div>
+      </section>
+
+      <section id="quality" class="section split section-observe" data-section="quality">
+        <div class="section-head">
+          <p class="eyebrow">Quality architecture</p>
+          <h2>Built for regulated conversations before the first quote.</h2>
+          <p>
+            Buyers can ask for COA, MSDS, specifications and country-specific documents
+            directly in the inquiry flow. The site captures those signals for follow-up.
+          </p>
+        </div>
+        <div class="quality-board">
+          <div id="qualityList" class="quality-list"></div>
+          <div class="document-panel">
+            <span class="panel-kicker">Documentation stack</span>
+            <h3>Inquiry-to-document workflow</h3>
+            <ol>
+              <li>Buyer selects product, market and quantity.</li>
+              <li>System scores lead quality and stores inquiry.</li>
+              <li>Admin dashboard surfaces hot leads and document requests.</li>
+              <li>Team responds with quote, COA, MSDS or partner facility details.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="global" class="section deep section-observe" data-section="global">
+        <div class="section-head invert">
+          <p class="eyebrow">Export markets</p>
+          <h2>Global reach without rigid market lock-in.</h2>
+          <p>
+            Markets are editable from the backend data file and designed for future
+            country-specific landing pages, SEO and distributor funnels.
+          </p>
+        </div>
+        <div id="marketGrid" class="market-grid"></div>
+      </section>
+
+      <section class="section section-observe" data-section="process">
+        <div class="section-head wide">
+          <p class="eyebrow">Conversion process</p>
+          <h2>Every visitor path is shaped toward qualified inquiry.</h2>
+        </div>
+        <div class="process-grid">
+          <article>
+            <span>01</span>
+            <h3>Product discovery</h3>
+            <p>Search, filter and product detail modals help buyers quickly identify fit.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Smart intake</h3>
+            <p>Forms collect email, phone, company, country, product, quantity and need.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Lead scoring</h3>
+            <p>The backend scores inquiries using buyer intent, documentation and quantity signals.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Admin routing</h3>
+            <p>Admin can view hot leads, analytics, settings and editable contact content.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section tinted section-observe" data-section="logos">
+        <div class="section-head">
+          <p class="eyebrow">Logo directions</p>
+          <h2>Four premium identity routes ready for refinement.</h2>
+        </div>
+        <div id="logoGrid" class="logo-grid"></div>
+      </section>
+
+      <section id="inquiry" class="section contact-section section-observe" data-section="inquiry">
+        <div class="contact-copy">
+          <p class="eyebrow">Buyer intake</p>
+          <h2>Send a structured inquiry to the local backend.</h2>
+          <p>
+            The form stores each lead in <code>data/inquiries.json</code>, adds a lead
+            score and makes it visible in the admin panel.
+          </p>
+          <div class="contact-lines">
+            <a id="contactPhone" href="tel:+919313554794">+91 9313554794</a>
+            <a id="contactEmail" href="mailto:ramshawalaharsh27@gmail.com">ramshawalaharsh27@gmail.com</a>
+            <a id="contactWhatsapp" href="https://wa.me/919313554794" target="_blank" rel="noreferrer">WhatsApp inquiry</a>
+          </div>
+        </div>
+        <form id="inquiryForm" class="inquiry-form">
+          <div class="form-grid">
+            <label>Name<input name="name" autocomplete="name" required></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required></label>
+            <label>Phone<input name="phone" autocomplete="tel" required></label>
+            <label>Company<input name="company" autocomplete="organization" required></label>
+            <label>Country<input name="country" autocomplete="country-name"></label>
+            <label>Quantity<input name="quantity" placeholder="Example: 25 kg, 10,000 units"></label>
+            <label class="full">Category<select name="category" id="inquiryCategory"></select></label>
+            <label class="full">Message<textarea name="message" rows="5" placeholder="Product, grade, documents, target country and timeline" required></textarea></label>
+            <label class="check full"><input type="checkbox" name="consent" required> I agree to be contacted about this inquiry.</label>
+          </div>
+          <button class="button primary" type="submit">Submit inquiry</button>
+          <p id="formStatus" class="form-status" role="status"></p>
+        </form>
+      </section>
+
+      <section class="section social-section section-observe" data-section="social">
+        <div class="section-head wide">
+          <p class="eyebrow">Social presence</p>
+          <h2>All social channels are ready to connect when your profiles are live.</h2>
+          <p>
+            Add profile URLs once they exist and these links become live across the
+            site, footer and AI assistant.
+          </p>
+        </div>
+        <div id="socialGrid" class="social-grid"></div>
+      </section>
+
+      <section id="admin" class="section admin-section section-observe" data-section="admin">
+        <div class="section-head wide">
+          <p class="eyebrow">Operations cockpit</p>
+          <h2>Editable backend, analytics and lead dashboard.</h2>
+          <p>
+            Use the local admin key from the server console. Default for this workspace:
+            <code>ramsha-admin-2026</code>.
+          </p>
+        </div>
+        <div class="admin-shell">
+          <form id="adminLogin" class="admin-login">
+            <label>Admin key<input id="adminKey" type="password" placeholder="Enter admin key"></label>
+            <button class="button secondary" type="submit">Load dashboard</button>
+          </form>
+          <div id="adminDashboard" class="admin-dashboard" hidden>
+            <div id="adminStats" class="admin-stats"></div>
+            <form id="settingsForm" class="settings-form">
+              <label>Office address<textarea name="officeAddress" rows="3"></textarea></label>
+              <label>Phone<input name="phone"></label>
+              <label>Email<input name="email" type="email"></label>
+              <label>Domain<input name="domain"></label>
+              <label>LinkedIn<input name="linkedin" placeholder="https://linkedin.com/company/..."></label>
+              <label>Instagram<input name="instagram" placeholder="https://instagram.com/..."></label>
+              <label>Facebook<input name="facebook" placeholder="https://facebook.com/..."></label>
+              <label>YouTube<input name="youtube" placeholder="https://youtube.com/@..."></label>
+              <label>X<input name="x" placeholder="https://x.com/..."></label>
+              <button class="button primary" type="submit">Save settings</button>
+            </form>
+            <div>
+              <h3>Recent inquiries</h3>
+              <div id="leadList" class="lead-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Ramsha Lifesciences Pvt. Ltd.</strong>
+        <p id="footerAddress">Editable office address, India</p>
+      </div>
+      <form id="newsletterForm" class="newsletter-form">
+        <label>Buyer updates<input name="email" type="email" placeholder="email@company.com" required></label>
+        <button class="button secondary" type="submit">Subscribe</button>
+      </form>
+      <div id="footerSocial" class="footer-social" aria-label="Social links"></div>
+    </footer>
+
+    <button id="chatToggle" class="chat-toggle" aria-expanded="false" aria-controls="chatPanel">AI</button>
+    <aside id="chatPanel" class="chat-panel" hidden>
+      <header>
+        <strong>Ramsha buyer assistant</strong>
+        <button id="chatClose" aria-label="Close assistant">x</button>
+      </header>
+      <div id="chatSocial" class="chat-social" aria-label="Social links"></div>
+      <div id="chatLog" class="chat-log"></div>
+      <form id="chatForm" class="chat-form">
+        <input name="message" placeholder="Ask about API, OEM, quote or documents" required>
+        <button type="submit">Send</button>
+      </form>
+    </aside>
+
+    <dialog id="productModal" class="product-modal">
+      <div id="productModalContent"></div>
+      <button id="modalClose" class="modal-close" aria-label="Close product details">x</button>
+    </dialog>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

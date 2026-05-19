@@ -1,0 +1,105 @@
+{
+  "company": {
+    "legalName": "Ramsha Lifesciences Pvt. Ltd.",
+    "shortName": "Ramsha Lifesciences",
+    "domain": "ramshalifesciences.com",
+    "apiDomain": "https://api.ramshalifesciences.com",
+    "email": "ramshawalaharsh27@gmail.com",
+    "phone": "+91 9313554794",
+    "whatsapp": "https://wa.me/919313554794",
+    "officeAddress": "Editable office address, India",
+    "positioning": "Premium pharmaceutical export, private labelling, third party manufacturing, R&D formulation and OEM solutions platform.",
+    "statusNote": "Exporter and sourcing partner today, built with flexible language for future manufacturing expansion."
+  },
+  "social": {
+    "linkedin": "",
+    "instagram": "",
+    "facebook": "",
+    "youtube": "",
+    "x": ""
+  },
+  "markets": [
+    "India",
+    "Myanmar",
+    "Sri Lanka",
+    "Nepal",
+    "Bangladesh",
+    "UAE",
+    "Saudi Arabia",
+    "Oman",
+    "Qatar",
+    "Kenya",
+    "Tanzania",
+    "Uganda",
+    "Nigeria",
+    "Ghana",
+    "South Africa",
+    "Morocco",
+    "Egypt",
+    "Vietnam",
+    "Cambodia",
+    "Philippines"
+  ],
+  "services": [
+    {
+      "id": "private-labelling",
+      "title": "Private Labelling",
+      "summary": "Brand-ready product development for pharma, nutraceutical, wellness and personal care lines.",
+      "details": "Packaging direction, label information planning, documentation handoff and vendor coordination for launch-ready private label programs."
+    },
+    {
+      "id": "third-party-manufacturing",
+      "title": "Third Party Manufacturing",
+      "summary": "Manufacturing coordination through verified partner facilities with flexible future expansion language.",
+      "details": "Buyer requirement capture, partner mapping, MOQ coordination, dossier checklist support and order progress tracking."
+    },
+    {
+      "id": "rd-formulation",
+      "title": "R&D Formulation",
+      "summary": "Concept-to-sample formulation support for tablets, capsules, powders, oils, creams and specialty blends.",
+      "details": "Ingredient shortlisting, dosage-format planning, stability questions, regulatory document planning and buyer-specific reformulation requests."
+    },
+    {
+      "id": "oem-solutions",
+      "title": "OEM Solutions",
+      "summary": "Custom sourcing and production coordination for brands, importers, distributors and tender buyers.",
+      "details": "Custom pack sizes, export documentation checklist, category mapping, supplier comparison and recurring procurement support."
+    },
+    {
+      "id": "export-sourcing",
+      "title": "Export Sourcing",
+      "summary": "International procurement support across APIs, nutraceuticals, essential oils, cosmetics and excipients.",
+      "details": "Country-specific quote routing, documentation request capture, catalog generation and buyer follow-up workflows."
+    }
+  ],
+  "qualityPillars": [
+    "Verified partner network",
+    "COA and document request flow",
+    "Batch traceability checklist",
+    "Regulatory-ready communication",
+    "Export packaging coordination",
+    "Future manufacturing-ready architecture"
+  ],
+  "logoConcepts": [
+    {
+      "style": "Professional",
+      "name": "Ramsha Meridian",
+      "meaning": "A precise globe-line mark for regulated export credibility."
+    },
+    {
+      "style": "Gen Z",
+      "name": "Ramsha Pulse",
+      "meaning": "A bright signal mark for a young, fast-moving life sciences brand."
+    },
+    {
+      "style": "Artistic Professional",
+      "name": "Ramsha Bloom Cell",
+      "meaning": "A cell-and-leaf hybrid for science, care and formulation creativity."
+    },
+    {
+      "style": "All Traits",
+      "name": "Ramsha Crown Helix",
+      "meaning": "A tailored monogram combining premium trust, global trade and scientific growth."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ramsha-lifesciences-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Ramsha Lifesciences website with editable content, products, inquiries, analytics, admin, and multilingual UI foundation.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
